@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Parth Mali | Portfolio</title>
+  <style>
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#1f2937;line-height:1.6}
+    header{position:sticky;top:0;z-index:10;background:#111827;color:#fff;box-shadow:0 3px 15px #0002}
+    nav{max-width:1100px;margin:auto;padding:16px 24px;display:flex;justify-content:space-between;align-items:center}
+    .logo{font-size:22px;font-weight:700}
+    .logo span{color:#60a5fa}
+    nav ul{display:flex;gap:22px;list-style:none}
+    nav a{color:#fff;text-decoration:none;font-size:14px}
+    nav a:hover{color:#60a5fa}
+    .hero{min-height:72vh;display:flex;align-items:center;background:linear-gradient(135deg,#111827,#1e3a8a);color:#fff}
+    .hero-inner{max-width:1100px;width:100%;margin:auto;padding:80px 24px}
+    .tag{display:inline-block;padding:7px 14px;border:1px solid #93c5fd;border-radius:30px;color:#bfdbfe;margin-bottom:20px;font-size:13px}
+    h1{font-size:clamp(42px,7vw,76px);line-height:1.05;margin-bottom:12px}
+    .hero h2{font-size:clamp(20px,3vw,30px);font-weight:400;color:#dbeafe;margin-bottom:20px}
+    .hero p{max-width:700px;color:#d1d5db;font-size:17px}
+    .buttons{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+    .btn{padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:700;border:1px solid #60a5fa}
+    .primary{background:#60a5fa;color:#111827}
+    .secondary{color:#fff}
+    section{max-width:1100px;margin:auto;padding:75px 24px}
+    .section-title{font-size:32px;margin-bottom:35px;color:#111827}
+    .section-title:after{content:"";display:block;width:55px;height:4px;background:#2563eb;margin-top:8px;border-radius:5px}
+    .about{display:grid;grid-template-columns:1.4fr .8fr;gap:35px}
+    .card{background:#fff;padding:28px;border-radius:14px;box-shadow:0 8px 30px #11182710}
+    .info p{margin:9px 0}.info strong{display:inline-block;width:95px}
+    .timeline{border-left:3px solid #bfdbfe;padding-left:25px}
+    .timeline h3{color:#1d4ed8}.timeline small{color:#6b7280}
+    .skills{display:flex;flex-wrap:wrap;gap:12px}
+    .skill{background:#e8f0ff;color:#1e40af;padding:9px 14px;border-radius:25px;font-weight:600;font-size:14px}
+    .education{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+    .education h3{margin-bottom:8px}
+    .education .grade{font-size:22px;font-weight:700;color:#2563eb}
+    .contact{background:#111827;color:#fff;border-radius:18px}
+    .contact h2{color:#fff}.contact h2:after{background:#60a5fa}
+    .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .contact-item{background:#1f2937;padding:20px;border-radius:10px}
+    .contact-item strong{display:block;color:#93c5fd;margin-bottom:4px}
+    .contact a{color:#fff;text-decoration:none}
+    footer{text-align:center;padding:25px;color:#6b7280;font-size:14px}
+    @media(max-width:700px){
+      nav ul{display:none}
+      .about,.education,.contact-grid{grid-template-columns:1fr}
+      .hero{min-height:65vh}
+      section{padding:55px 18px}
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Parth <span>Mali</span></div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-inner">
+      <span class="tag">Software Development • Full Stack MERN</span>
+      <h1>Parth Mali</h1>
+      <h2>Software Development Student</h2>
+      <p>Detail-oriented and analytical professional with technical knowledge, basic SQL skills and problem-solving abilities, seeking opportunities to contribute to technical implementation, customer satisfaction and organizational growth.</p>
+      <div class="buttons">
+        <a class="btn primary" href="#contact">Contact Me</a>
+        <a class="btn secondary" href="#skills">View Skills</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+      <div class="card">
+        <p>I am pursuing Software Development (I.M.Sc.IT) at Gujarat University and currently studying in Semester 7. I enjoy working with web technologies and building my technical skills through practical development experience.</p>
+        <p style="margin-top:15px">My experience includes Full Stack (MERN) Development, with knowledge of React.js, JavaScript, HTML5, CSS3 and databases such as MongoDB and MySQL.</p>
+      </div>
+      <div class="card info">
+        <p><strong>Location</strong> Ahmedabad</p>
+        <p><strong>Phone</strong> 6351834514</p>
+        <p><strong>Email</strong> <a href="mailto:parthmali2304@gmail.com">parthmali2304@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="section-title">Experience</h2>
+    <div class="card timeline">
+      <h3>Grras IT Solutions</h3>
+      <small>Full Stack (MERN) Development • 1 Month</small>
+      <p style="margin-top:12px">Practical experience in the MERN stack and full-stack development workflows.</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="card">
+      <h3 style="margin-bottom:15px">Programming Languages</h3>
+      <div class="skills">
+        <span class="skill">C</span><span class="skill">PHP</span><span class="skill">Python</span>
+      </div>
+      <h3 style="margin:28px 0 15px">Web Technologies</h3>
+      <div class="skills">
+        <span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span><span class="skill">React.js</span>
+      </div>
+      <h3 style="margin:28px 0 15px">Tools & Software</h3>
+      <div class="skills">
+        <span class="skill">Visual Studio Code</span><span class="skill">Git</span><span class="skill">GitHub</span>
+      </div>
+      <h3 style="margin:28px 0 15px">Databases</h3>
+      <div class="skills">
+        <span class="skill">MongoDB</span><span class="skill">MySQL</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="education">
+      <div class="card">
+        <h3>The H.B.K. New High School — Shahibaug</h3>
+        <p>10th Standard</p>
+        <div class="grade">61.33%</div>
+        <p style="margin-top:8px">12th Standard (Commerce)</p>
+        <div class="grade">69.71%</div>
+      </div>
+      <div class="card">
+        <h3>Gujarat University</h3>
+        <p>Software Development (I.M.Sc.IT)</p>
+        <div class="grade">Semester 7</div>
+        <p style="margin-top:8px">Currently pursuing the program with a focus on software development and technical skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact card">
+      <h2 class="section-title">Let's Connect</h2>
+      <div class="contact-grid">
+        <div class="contact-item"><strong>Phone</strong><a href="tel:6351834514">6351834514</a></div>
+        <div class="contact-item"><strong>Email</strong><a href="mailto:parthmali2304@gmail.com">parthmali2304@gmail.com</a></div>
+        <div class="contact-item"><strong>Location</strong>Ahmedabad</div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Parth Mali. Built with HTML & CSS.</footer>
+
+</body>
+</html>
